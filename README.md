@@ -290,4 +290,4 @@ The site will be available at `https://<username>.github.io/epub-optimizer-xtein
 
 ## License
 
-MIT License - see [LICENSE](LICENSE) file.
+[MITNC-1.0](LICENSE).
